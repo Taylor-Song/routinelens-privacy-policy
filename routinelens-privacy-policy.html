@@ -1,0 +1,221 @@
+from pathlib import Path
+
+html = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - RoutineLens</title>
+  <style>
+    :root {
+      --bg: #fff8f0;
+      --card: #ffffff;
+      --text: #26332f;
+      --muted: #66736f;
+      --accent: #2f7d7a;
+      --border: #e7dfd6;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(38, 51, 47, 0.06);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .meta {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin-top: 32px;
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+
+    p, li {
+      font-size: 1rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .note {
+      background: #f4fbf8;
+      border: 1px solid #d7ebe6;
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: var(--text);
+    }
+
+    footer {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>Privacy Policy for RoutineLens</h1>
+      <p class="meta">Effective date: June 5, 2026</p>
+
+      <p>
+        RoutineLens is a routine bottleneck analysis app designed to help users record repeated daily routines and understand what tends to be delayed, missed, skipped, or completed. This Privacy Policy explains how RoutineLens handles information when you use the app.
+      </p>
+
+      <div class="note">
+        <strong>Summary:</strong> RoutineLens is designed as a privacy-friendly app. Routine data is stored locally on your device. The app does not require account registration and does not provide cloud sync.
+      </div>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        RoutineLens may store information that you enter into the app, including:
+      </p>
+      <ul>
+        <li>Routine titles</li>
+        <li>Routine categories</li>
+        <li>Repeat days and target times</li>
+        <li>Allowed delay settings</li>
+        <li>Routine importance settings</li>
+        <li>Routine notes</li>
+        <li>Routine completion, delay, missed, skipped, or pending status logs</li>
+        <li>App settings, such as selected language and notification preferences</li>
+      </ul>
+      <p>
+        This information is used to provide the app's core features, including routine tracking, daily status summaries, and bottleneck insights.
+      </p>
+
+      <h2>2. Local Storage</h2>
+      <p>
+        RoutineLens stores routine and settings data locally on your device. We do not operate a user account system, and RoutineLens does not upload your routine records to our own server.
+      </p>
+      <p>
+        If you uninstall the app or clear app data, locally stored data may be deleted according to your device and operating system behavior.
+      </p>
+
+      <h2>3. Notifications</h2>
+      <p>
+        RoutineLens may request notification-related permissions so it can send routine reminder notifications. These reminders are generated based on the routines and reminder settings you configure in the app.
+      </p>
+      <p>
+        You can enable or disable notifications through the app settings or your device settings. If notification permission is not granted, reminder notifications may not appear.
+      </p>
+
+      <h2>4. Advertising</h2>
+      <p>
+        RoutineLens may display advertisements using Google AdMob. Google AdMob may collect and process certain data such as device identifiers, advertising identifiers, app interactions, diagnostics, and related information in accordance with Google's own policies.
+      </p>
+      <p>
+        For more information about how Google handles data in advertising services, please review Google's privacy and advertising policies.
+      </p>
+
+      <h2>5. Third-Party Services</h2>
+      <p>
+        RoutineLens may use third-party services necessary for app functionality, analytics, crash diagnostics, advertising, or distribution through Google Play. These third-party services may process data according to their own privacy policies.
+      </p>
+      <p>
+        Third-party services that may be relevant include:
+      </p>
+      <ul>
+        <li>Google Play services</li>
+        <li>Google AdMob</li>
+      </ul>
+
+      <h2>6. Data Sharing</h2>
+      <p>
+        We do not sell your personal information. RoutineLens does not intentionally share your locally stored routine records with our own server.
+      </p>
+      <p>
+        Data may be processed by third-party services such as Google AdMob or Google Play services as described above, or when required by law, regulation, legal process, or enforceable governmental request.
+      </p>
+
+      <h2>7. Data Security</h2>
+      <p>
+        RoutineLens is designed to keep routine records on your device. However, no method of electronic storage or transmission is completely secure. You are responsible for maintaining the security of your device, including using device lock features and keeping your operating system up to date.
+      </p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>
+        RoutineLens is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe that a child has provided personal information through the app, please contact us so we can review the situation.
+      </p>
+
+      <h2>9. International Users</h2>
+      <p>
+        RoutineLens may be used in multiple countries and languages. Third-party services used by the app, such as Google services, may process data in countries other than your country of residence according to their own policies and legal bases.
+      </p>
+
+      <h2>10. Your Choices</h2>
+      <p>
+        You can manage your information and app behavior in the following ways:
+      </p>
+      <ul>
+        <li>Edit or delete routines within the app where available.</li>
+        <li>Disable routine reminders through the app or device settings.</li>
+        <li>Clear app data through your device settings.</li>
+        <li>Uninstall the app to remove locally stored app data from your device, subject to your operating system behavior.</li>
+      </ul>
+
+      <h2>11. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. If we make changes, we will update the effective date at the top of this page. Continued use of RoutineLens after changes means you accept the updated Privacy Policy.
+      </p>
+
+      <h2>12. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or RoutineLens, you can contact us at:
+      </p>
+      <p>
+        <a href="mailto:gmtsdk@gmail.com">gmtsdk@gmail.com</a>
+      </p>
+
+      <footer>
+        <p>&copy; 2026 RoutineLens. All rights reserved.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
+"""
+
+path = Path("/mnt/data/routinelens_privacy_policy_2026-06-05.html")
+path.write_text(html, encoding="utf-8")
+path.as_posix()
